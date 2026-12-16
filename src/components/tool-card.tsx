@@ -5,6 +5,7 @@ import { Check, Heart, Plus } from "lucide-react";
 import type { Tool } from "@/lib/types";
 import { categoryById } from "@/data/categories";
 import { FREE_TYPE_LABELS, cn, formatPrice, lowestPaidPrice } from "@/lib/utils";
+import { categoryStyle } from "@/lib/category-colors";
 import { useAtlas, MAX_COMPARE } from "./providers";
 import { ToolLogo } from "./tool-logo";
 
@@ -23,6 +24,7 @@ export function ToolCard({ tool }: { tool: Tool }) {
   const cmpFull = ready && compare.length >= MAX_COMPARE && !inCmp;
   const price = pricingSummary(tool);
   const category = categoryById[tool.category];
+  const style = categoryStyle(tool.category);
 
   return (
     <article className="card card-hover flex flex-col p-5">
@@ -32,7 +34,10 @@ export function ToolCard({ tool }: { tool: Tool }) {
           <Link href={`/tools/${tool.slug}`} className="block truncate text-base font-bold text-white hover:text-sky">
             {tool.name}
           </Link>
-          <p className="mt-0.5 text-xs text-slate-400">{category?.short ?? tool.category}</p>
+          <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-400">
+            <span className={cn("h-1.5 w-1.5 shrink-0 rounded-full", style.dot)} />
+            {category?.short ?? tool.category}
+          </p>
         </div>
         <button
           type="button"
@@ -66,26 +71,26 @@ export function ToolCard({ tool }: { tool: Tool }) {
         ))}
       </div>
 
-      <div className="mt-4 flex items-end justify-between gap-2 border-t border-line/70 pt-4">
-        <div>
-          <p className="text-sm font-bold text-white">{price.main}</p>
-          <p className="text-[11px] text-slate-500">{price.sub}</p>
+      <div className="mt-auto pt-4">
+        <div className="flex items-center justify-between gap-2 border-t border-line/70 pt-4">
+          <p className="whitespace-nowrap text-sm font-bold text-white">{price.main}</p>
+          <p className="whitespace-nowrap text-[11px] text-slate-500">{price.sub}</p>
         </div>
-        <div className="flex items-center gap-1.5">
+        <div className="mt-3 flex items-center gap-2">
           <button
             type="button"
             onClick={() => toggleCompare(tool.slug)}
             disabled={cmpFull}
             title={cmpFull ? `You can compare up to ${MAX_COMPARE} tools` : undefined}
             className={cn(
-              "btn-ghost btn-sm",
+              "btn-ghost btn-sm flex-1",
               inCmp && "border-brand/70 bg-brand/15 text-sky",
             )}
           >
             {inCmp ? <Check className="h-3.5 w-3.5" /> : <Plus className="h-3.5 w-3.5" />}
             Compare
           </button>
-          <Link href={`/tools/${tool.slug}`} className="btn-primary btn-sm">
+          <Link href={`/tools/${tool.slug}`} className="btn-primary btn-sm flex-1">
             Details
           </Link>
         </div>
