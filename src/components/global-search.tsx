@@ -51,10 +51,10 @@ export function GlobalSearch({
       inputRef.current?.select();
     }
     window.addEventListener("keydown", onKey);
-    window.addEventListener("lantern:focus-search", onFocusRequest);
+    window.addEventListener("pickai:focus-search", onFocusRequest);
     return () => {
       window.removeEventListener("keydown", onKey);
-      window.removeEventListener("lantern:focus-search", onFocusRequest);
+      window.removeEventListener("pickai:focus-search", onFocusRequest);
     };
   }, [variant]);
 

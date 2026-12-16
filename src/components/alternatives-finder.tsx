@@ -99,7 +99,7 @@ export function AlternativesFinder() {
           Find a better alternative to any AI tool
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-400 sm:text-base">
-          Choose a tool you already use. Lantern lists similar products from the directory and explains why each one
+          Choose a tool you already use. PickAI lists similar products from the directory and explains why each one
           may suit you: lower price, better free access, open source or wider platform support.
         </p>
       </div>

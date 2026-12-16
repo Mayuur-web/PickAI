@@ -56,7 +56,7 @@ export function AppSidebar() {
   }
 
   function focusSearch() {
-    window.dispatchEvent(new Event("lantern:focus-search"));
+    window.dispatchEvent(new Event("pickai:focus-search"));
   }
 
   return (

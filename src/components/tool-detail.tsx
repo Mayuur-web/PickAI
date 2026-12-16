@@ -453,7 +453,7 @@ export function ToolDetail({ slug }: { slug: string }) {
               How we verify
             </h2>
             <p className="mt-2 text-xs leading-relaxed text-slate-400">
-              Every plan record stores a source URL and a last-verified date. Lantern links to official provider pages
+              Every plan record stores a source URL and a last-verified date. PickAI links to official provider pages
               and does not host AI models or handle payments.
             </p>
           </section>

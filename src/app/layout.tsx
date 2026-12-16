@@ -8,11 +8,11 @@ import { CompareTray } from "@/components/compare-tray";
 
 export const metadata: Metadata = {
   title: {
-    default: "Lantern — Find the right AI tool.",
-    template: "%s · Lantern",
+    default: "PickAI — Pick the right AI tool.",
+    template: "%s · PickAI",
   },
   description:
-    "Lantern is a warm, simple home for AI tools. Explore categories, compare pricing and features, find free plans and alternatives, and check offers with sources.",
+    "PickAI is a warm, simple home for AI tools. Explore categories, compare pricing and features, find free plans and alternatives, and check offers with sources.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

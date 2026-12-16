@@ -4,8 +4,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import type { Review, Stack } from "@/lib/types";
 import { uid } from "@/lib/utils";
 
-const STORAGE_KEY = "lantern-v1";
-const THEME_KEY = "lantern-theme";
+const STORAGE_KEY = "pickai-v1";
+const THEME_KEY = "pickai-theme";
 export const MAX_COMPARE = 4;
 
 type Theme = "light" | "dark";

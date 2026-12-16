@@ -99,7 +99,7 @@ export default function HomePage() {
 
               <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
                 <strong className="font-semibold text-slate-200">Pricing, free plans and plain comparisons</strong> for
-                the tools people actually use. Lantern keeps the details together, so you can choose in minutes and not
+                the tools people actually use. PickAI keeps the details together, so you can choose in minutes and not
                 in twenty open tabs.
               </p>
 
@@ -280,7 +280,7 @@ export default function HomePage() {
               <p className="eyebrow">Free AI Finder</p>
               <h2 className="section-title mt-2">Not all &ldquo;free&rdquo; plans are equal</h2>
               <p className="muted mt-2 max-w-2xl">
-                Lantern separates six types of free access, so you know if a tool is truly free, limited, or just a
+                PickAI separates six types of free access, so you know if a tool is truly free, limited, or just a
                 short trial.
               </p>
             </div>

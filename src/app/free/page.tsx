@@ -37,7 +37,7 @@ export default function FreePage() {
           Find AI tools you can use for free
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-400 sm:text-base">
-          &ldquo;Free&rdquo; can mean many things. Lantern sorts every free option into six clear types, so you can see
+          &ldquo;Free&rdquo; can mean many things. PickAI sorts every free option into six clear types, so you can see
           what is truly free, what has limits, and what is only a short trial. A tool can appear under more than one
           type.
         </p>

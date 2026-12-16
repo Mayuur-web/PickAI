@@ -43,7 +43,7 @@ export function SiteHeader() {
 
   function focusSearch() {
     setMenuOpen(false);
-    window.dispatchEvent(new Event("lantern:focus-search"));
+    window.dispatchEvent(new Event("pickai:focus-search"));
   }
 
   return (

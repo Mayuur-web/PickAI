@@ -8,7 +8,7 @@ export function SiteFooter() {
         <div className="md:col-span-2">
           <BrandLockup />
           <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-400">
-            Find the right AI tool without twenty open tabs. Lantern keeps pricing, free-plan details, alternatives and
+            Find the right AI tool without twenty open tabs. PickAI keeps pricing, free-plan details, alternatives and
             offers together in one calm place.
           </p>
           <p className="mt-4 max-w-md rounded-xl border border-amber-400/25 bg-amber-400/10 p-3 text-xs leading-relaxed text-amber-100">
@@ -37,8 +37,8 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-line py-5">
         <div className="container-page flex flex-col items-center justify-between gap-2 text-xs text-slate-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} Lantern. Free to use for discovery and comparison.</p>
-          <p>Lantern does not host or provide AI models. It links to official provider websites.</p>
+          <p>© {new Date().getFullYear()} PickAI. Free to use for discovery and comparison.</p>
+          <p>PickAI does not host or provide AI models. It links to official provider websites.</p>
         </div>
       </div>
     </footer>

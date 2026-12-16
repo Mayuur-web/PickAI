@@ -78,11 +78,11 @@ export function DealsClient() {
       <div className="card mt-10 flex items-start gap-3 p-5">
         <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-mint" />
         <div className="text-xs leading-relaxed text-slate-400">
-          <p className="text-sm font-semibold text-white">How Lantern checks offers</p>
+          <p className="text-sm font-semibold text-white">How PickAI checks offers</p>
           <p className="mt-1">
             Each offer record stores an eligibility summary, a validity note, a region, a source URL and a last-verified
             date. We do not currently list referral benefits or lifetime deals because none are verified for the tools in
-            this directory. Lantern is free and has no affiliate links in these listings.
+            this directory. PickAI is free and has no affiliate links in these listings.
           </p>
         </div>
       </div>
