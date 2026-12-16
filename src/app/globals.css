@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --c-ink: #f3efe3;
+  --c-ink-2: #eae4d5;
+  --c-panel: #fbf9f2;
+  --c-panel-2: #fffdf8;
+  --c-line: #dcd4c0;
+  --c-sky: #84610f;
+  --c-brand: #f1cd5c;
+  --c-brand-strong: #e7c144;
+  --c-on-brand: #1c1912;
+  --c-mint: #1b7a50;
+  --c-white: #1c1912;
+  --c-slate-100: #262219;
+  --c-slate-200: #383227;
+  --c-slate-300: #4b4438;
+  --c-slate-400: #6c6457;
+  --c-slate-500: #8b8272;
+  --c-slate-600: #b3aa97;
+  --c-amber-100: #5a4206;
+  --c-amber-200: #6a4e08;
+  --c-amber-300: #916508;
+  --c-amber-400: #dca81c;
+  --c-rose-200: #9f1239;
+  --c-rose-300: #9f1239;
+  --c-rose-400: #be123c;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --c-ink: #161511;
+  --c-ink-2: #1c1a16;
+  --c-panel: #1f1d18;
+  --c-panel-2: #27241e;
+  --c-line: #35312a;
+  --c-sky: #f0cd62;
+  --c-brand: #f1cd5c;
+  --c-brand-strong: #f8d974;
+  --c-on-brand: #1c1912;
+  --c-mint: #86dcaa;
+  --c-white: #f6f1e4;
+  --c-slate-100: #f0ece0;
+  --c-slate-200: #e5e0d3;
+  --c-slate-300: #cec8b9;
+  --c-slate-400: #a29b8c;
+  --c-slate-500: #7c7668;
+  --c-slate-600: #5c574c;
+  --c-amber-100: #f7e3ab;
+  --c-amber-200: #f3d88b;
+  --c-amber-300: #f0cd62;
+  --c-amber-400: #f2c94c;
+  --c-rose-200: #fecdd3;
+  --c-rose-300: #fda4af;
+  --c-rose-400: #fb7185;
+}
+
+@theme inline {
+  --color-ink: var(--c-ink);
+  --color-ink-2: var(--c-ink-2);
+  --color-panel: var(--c-panel);
+  --color-panel-2: var(--c-panel-2);
+  --color-line: var(--c-line);
+  --color-sky: var(--c-sky);
+  --color-brand: var(--c-brand);
+  --color-brand-strong: var(--c-brand-strong);
+  --color-on-brand: var(--c-on-brand);
+  --color-mint: var(--c-mint);
+  --color-white: var(--c-white);
+  --color-slate-100: var(--c-slate-100);
+  --color-slate-200: var(--c-slate-200);
+  --color-slate-300: var(--c-slate-300);
+  --color-slate-400: var(--c-slate-400);
+  --color-slate-500: var(--c-slate-500);
+  --color-slate-600: var(--c-slate-600);
+  --color-amber-100: var(--c-amber-100);
+  --color-amber-200: var(--c-amber-200);
+  --color-amber-300: var(--c-amber-300);
+  --color-amber-400: var(--c-amber-400);
+  --color-rose-200: var(--c-rose-200);
+  --color-rose-300: var(--c-rose-300);
+  --color-rose-400: var(--c-rose-400);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-ink text-slate-200 font-sans antialiased;
+    background-image: radial-gradient(
+      900px 420px at 6% -8%,
+      color-mix(in srgb, var(--c-brand) 14%, transparent),
+      transparent 65%
+    );
+    background-attachment: fixed;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--c-brand) 55%, transparent);
+  }
+  a {
+    @apply transition-colors;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-panel;
+  }
+  .card-hover {
+    @apply transition duration-200 hover:-translate-y-0.5 hover:border-brand hover:shadow-[0_14px_34px_-24px_rgba(28,25,18,0.45)];
+  }
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-on-brand shadow-sm transition hover:bg-brand-strong active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-line bg-panel-2 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:border-brand hover:bg-brand/10 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5 text-xs;
+  }
+  .input {
+    @apply w-full rounded-xl border border-line bg-panel-2 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-sky/60 focus:ring-2 focus:ring-brand/30;
+  }
+  .chip {
+    @apply inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-line bg-panel-2 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:border-sky/50 hover:bg-brand/10 hover:text-white;
+  }
+  .chip-active {
+    @apply border-brand bg-brand font-semibold text-on-brand hover:bg-brand hover:text-on-brand;
+  }
+  .tag {
+    @apply inline-flex items-center gap-1 rounded-md border border-line bg-ink-2/70 px-2 py-0.5 text-[11px] font-medium text-slate-300;
+  }
+  .section-title {
+    @apply text-2xl font-extrabold tracking-tight text-white sm:text-3xl;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500;
+  }
+  .eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 999px;
+    background: var(--c-mint);
+  }
+  .muted {
+    @apply text-sm text-slate-400;
+  }
+  .link {
+    @apply font-medium text-sky underline-offset-4 hover:underline;
+  }
+  .marker {
+    @apply inline-block rounded-[0.42em] bg-brand px-3 pb-0.5 pt-0.5 text-on-brand;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .kbd {
+    @apply inline-flex h-5 min-w-5 items-center justify-center rounded-md border border-line bg-panel-2 px-1.5 font-sans text-[10px] font-semibold text-slate-500;
+  }
+}
