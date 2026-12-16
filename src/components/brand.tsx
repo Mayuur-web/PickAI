@@ -6,7 +6,7 @@ export function BrandMark({ className }: { className?: string }) {
     <span
       aria-hidden="true"
       className={cn(
-        "inline-flex shrink-0 items-center justify-center rounded-[10px] bg-brand text-on-brand ring-1 ring-on-brand/10",
+        "inline-flex shrink-0 items-center justify-center rounded-xl bg-[linear-gradient(135deg,#6366f1_0%,#8b5cf6_55%,#14b8a6_130%)] text-[#ffffff] shadow-sm shadow-indigo-500/30 ring-1 ring-[#ffffff]/20",
         className ?? "h-9 w-9",
       )}
     >
@@ -42,7 +42,7 @@ export function BrandLockup({
   return (
     <Link href="/" onClick={onClick} className={cn("flex shrink-0 items-center gap-2.5", className)}>
       <BrandMark className={markClassName} />
-      <span className="text-[19px] font-extrabold leading-none tracking-[-0.03em] text-white">
+      <span className="font-display text-[20px] font-extrabold leading-none tracking-[-0.04em] text-white">
         Pick<span className="text-sky">AI</span>
       </span>
     </Link>

@@ -13,7 +13,7 @@ export function CompareTray() {
   if (!ready || compare.length === 0 || pathname === "/compare") return null;
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-40 flex justify-center px-3 lg:pl-[256px]">
+    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-40 flex justify-center px-3">
       <div className="pointer-events-auto flex max-w-full items-center gap-2 rounded-2xl border border-line bg-panel px-3 py-2.5 shadow-2xl shadow-black/25 sm:gap-3 sm:px-4">
         <GitCompareArrows className="hidden h-4 w-4 shrink-0 text-sky sm:block" />
         <div className="flex min-w-0 items-center gap-1.5 overflow-x-auto">
